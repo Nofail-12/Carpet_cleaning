@@ -1,0 +1,14 @@
+import mongoose from 'mongoose';
+
+const bookingSchema = new mongoose.Schema({
+  name: { type: String, required: true },
+  email: { type: String, required: true },
+  phone: { type: String, required: true },
+  service: { type: String, required: true },
+  location: { type: String,  enum: ['London', 'Colchester', 'Chelmsford', 'Southampton', 'Portsmouth'], required: true },
+  date: { type: Date, required: true },
+  message: { type: String },
+}, { timestamps: true });
+
+const Booking = mongoose.model('Booking', bookingSchema);
+export default Booking;

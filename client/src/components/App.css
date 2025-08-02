@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+
+@keyframes fadeInOut {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
+}
+
+.animate-fadeLoop {
+  animation: fadeInOut 4s ease-in-out infinite;
+}
+
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 10px;
+  
+}
+
+::-webkit-scrollbar-track {
+  background: #f0f0f0; /* light track */
+  border-radius: 8px;
+ 
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #1a7749; /* green thumb */
+  border-radius: 8px;
+  border: 2px solid #f0f0f0; /* adds padding inside */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #145c38; /* darker on hover */
+  cursor:pointer;
+}
